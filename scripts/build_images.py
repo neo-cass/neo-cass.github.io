@@ -47,6 +47,10 @@ GALLERY = {
     "graduation": ("IMG_5073.HEIC", (0, 0, 3024, 3360)),  # floor trimmed below the shoes
     "thesis-talk": ("IMG_1909.HEIC", (480, 700, 2500, 3300)),  # screen + speaker + lectern
     "poster-day": ("IMG_2651.jpeg", (0, 0, 2733, 2540)),
+    "lauterbrunnen": ("IMG_1311.jpg", (0, 560, 2062, 3365)),  # sky and foreground grass trimmed
+    "jura-lac-leman": ("IMG_3095.jpg", (100, 600, 2956, 3456)),  # square, Neo centred
+    "cms": ("IMG_0670.HEIC", (0, 0, 2541, 3050)),  # stops above the access badge
+    "cern-group": ("IMG_0800.JPG", (0, 250, 7480, 4000)),  # centred on the projection screen
 }
 PROFILE = ("IMG_5073.HEIC", (1062, 740, 1922, 1600))  # head and shoulders
 FACE = ("IMG_5073.HEIC", (1208, 812, 1776, 1380))     # tight crop for tiny icons
